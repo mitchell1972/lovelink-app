@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "LoveLink",
+    "slug": "lovelink",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "lovelink",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lovelink.app"
+    },
+    "android": {
+      "package": "com.lovelink.app"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
